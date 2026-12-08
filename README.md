@@ -63,5 +63,5 @@ Top 10 farmers give stable supply.
 - data - Messy and Clean CSVs
 - sql - SQL Queries, CTE, RANK, LAG, CASE WHEN
 - notebooks - Python Cleaning plus Six Plotly Dashboards
-- dashboards - Screenshots of Six Dashboards, Coming Soon
+  
 
